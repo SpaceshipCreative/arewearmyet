@@ -608,6 +608,8 @@ models:
       - "https://raw.githubusercontent.com/omacom/omarchy-pkgs/8bfbfd75/pkgbuilds/linux-omarchy-dtbs/0014-arm64-dts-qcom-Add-the-ASUS-Vivobook-S16-S360.patch#glymur-asus-vivobook-s16-s3607na.dts"
     model_numbers: ["S3607NA"]
     acpi: ["firmware/asus-vivobook-s16-s3607na"]
+    reports:
+      - { state: "workaround", distro: "Omarchy", note: "On BIOS 313 the live USB clock was behind a trusted key. Setting the correct UTC time before retrying let the install finish (NOTE-NPMYDJM3PR). Boots to the desktop on 7.3.6-47-omarchy. HDMI including hotplug worked with the third PHY clock fix (RUN-S53XBACERY). A local UCM match enabled speakers and built-in microphones. Adding the WCD9378 routes and the UX3407NA four-stream topology enabled stereo wired headphones. Headset mic untested.", checked: "2026-12" }
     sources:
       - https://www.asus.com/laptops/for-home/vivobook/asus-vivobook-s16-s3607q/techspec/
       - https://www.qualcomm.com/snapdragon/laptops-and-tablets/laptop-device-finder/asus-vivobook-s16

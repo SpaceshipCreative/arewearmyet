@@ -3845,8 +3845,8 @@
     "nvidiaWorks": 7,
     "nvidiaExpected": 15,
     "works": 32,
-    "should": 41,
-    "workaround": 6,
+    "should": 40,
+    "workaround": 7,
     "problems": 2,
     "notYet": 7,
     "deviceTree": 84,
@@ -3858,8 +3858,8 @@
     "acpiWanted": 4,
     "machine": {
       "team": 8,
-      "omarchy": 35,
-      "linux": 39,
+      "omarchy": 36,
+      "linux": 38,
       "nobody": 6
     },
     "byPiece": {
@@ -8636,10 +8636,17 @@
         "https://www.qualcomm.com/snapdragon/laptops-and-tablets/laptop-device-finder/asus-vivobook-s16"
       ],
       "notes": null,
-      "outcome": "should",
-      "bootable": "stable",
-      "reports": [],
-      "machine": "linux",
+      "outcome": "workaround",
+      "bootable": "workaround",
+      "reports": [
+        {
+          "state": "workaround",
+          "distro": "Omarchy",
+          "note": "On BIOS 313 the live USB clock was behind a trusted key. Setting the correct UTC time before retrying let the install finish (NOTE-NPMYDJM3PR). Boots to the desktop on 7.3.6-47-omarchy. HDMI including hotplug worked with the third PHY clock fix (RUN-S53XBACERY). A local UCM match enabled speakers and built-in microphones. Adding the WCD9378 routes and the UX3407NA four-stream topology enabled stereo wired headphones. Headset mic untested.",
+          "checked": "2026-12"
+        }
+      ],
+      "machine": "omarchy",
       "omarchy": {
         "deviceTree": "stable",
         "deviceTreePull": null,
@@ -8703,8 +8710,15 @@
           ],
           "ids": [],
           "stubble": [],
-          "outcome": "should",
-          "reports": []
+          "outcome": "workaround",
+          "reports": [
+            {
+              "state": "workaround",
+              "distro": "Omarchy",
+              "note": "On BIOS 313 the live USB clock was behind a trusted key. Setting the correct UTC time before retrying let the install finish (NOTE-NPMYDJM3PR). Boots to the desktop on 7.3.6-47-omarchy. HDMI including hotplug worked with the third PHY clock fix (RUN-S53XBACERY). A local UCM match enabled speakers and built-in microphones. Adding the WCD9378 routes and the UX3407NA four-stream topology enabled stereo wired headphones. Headset mic untested.",
+              "checked": "2026-12"
+            }
+          ]
         }
       ],
       "boot": "uefi",
