@@ -8642,7 +8642,7 @@
         {
           "state": "workaround",
           "distro": "Omarchy",
-          "note": "On BIOS 313 the live USB clock was behind a trusted key. Setting the correct UTC time before retrying let the install finish (NOTE-NPMYDJM3PR). Boots to the desktop on 7.3.6-47-omarchy. HDMI including hotplug worked with the third PHY clock fix (RUN-S53XBACERY). A local UCM match enabled speakers and built-in microphones. Adding the WCD9378 routes and the UX3407NA four-stream topology enabled stereo wired headphones. Headset mic untested.",
+          "note": "On BIOS 313 the live USB clock was behind a trusted key. Setting the correct UTC time before retrying let the install finish (NOTE-NPMYDJM3PR). Boots to the desktop on 7.3.6-47-omarchy. HDMI including hotplug worked with the third PHY clock fix (RUN-S53XBACERY). A local UCM match enabled speakers and built-in microphones. Adding the WCD9378 routes and the UX3407NA four-stream topology enabled stereo wired headphones. Headset mic untested. With both USB4 hosts enabled, router firmware and a Qualcomm redriver fix, a TS4 connected at 40 Gb/s on each USB-C port using the original long cable. Keyboard, mouse and DisplayPort worked on both. A software cursor fixed an invisible pointer on the dock display (RUN-9567BGN4F3, RUN-XQD43W37VZ).",
           "checked": "2026-12"
         }
       ],
@@ -8715,7 +8715,7 @@
             {
               "state": "workaround",
               "distro": "Omarchy",
-              "note": "On BIOS 313 the live USB clock was behind a trusted key. Setting the correct UTC time before retrying let the install finish (NOTE-NPMYDJM3PR). Boots to the desktop on 7.3.6-47-omarchy. HDMI including hotplug worked with the third PHY clock fix (RUN-S53XBACERY). A local UCM match enabled speakers and built-in microphones. Adding the WCD9378 routes and the UX3407NA four-stream topology enabled stereo wired headphones. Headset mic untested.",
+              "note": "On BIOS 313 the live USB clock was behind a trusted key. Setting the correct UTC time before retrying let the install finish (NOTE-NPMYDJM3PR). Boots to the desktop on 7.3.6-47-omarchy. HDMI including hotplug worked with the third PHY clock fix (RUN-S53XBACERY). A local UCM match enabled speakers and built-in microphones. Adding the WCD9378 routes and the UX3407NA four-stream topology enabled stereo wired headphones. Headset mic untested. With both USB4 hosts enabled, router firmware and a Qualcomm redriver fix, a TS4 connected at 40 Gb/s on each USB-C port using the original long cable. Keyboard, mouse and DisplayPort worked on both. A software cursor fixed an invisible pointer on the dock display (RUN-9567BGN4F3, RUN-XQD43W37VZ).",
               "checked": "2026-12"
             }
           ]
